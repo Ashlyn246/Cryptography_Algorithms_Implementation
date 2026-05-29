@@ -1,0 +1,2 @@
+This is a sample file.
+You can either enter content here or add new files which need to be encrypted, to the folder files.
